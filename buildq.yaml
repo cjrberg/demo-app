@@ -1,0 +1,25 @@
+github_owner: ''
+github_repo: ''
+base_branch: main
+required_checks:
+- python -m pytest -q
+command_allowlist_enabled: false
+command_allowlist:
+- python -m pytest -q
+max_loc_changed_default: 500
+max_files_changed_default: 20
+forbidden_globs:
+- .env
+- .env.*
+- '*.pem'
+- '*.key'
+- credentials.*
+approval_globs: []
+sensitive_globs: []
+llm:
+  provider: packet
+  model: ''
+  planner_model: ''
+  verifier_model: ''
+  max_tokens: 4096
+  temperature: 0.0
